@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ajmi Apps</title>
-<meta name="description" content="iPhone apps by Issameddine Ajmi.">
+<meta name="description" content="Apps by Issameddine Ajmi.">
 <link rel="icon" href="noorradio/icon.png">
 <style>
   :root { --blue:#1b55a8; --navy:#0b2a5c; --gold:#d9a63c; --ink:#1c2430; --muted:#5b6675; --bg:#f4f6fa; --card:#ffffff; --line:#e1e6ee; }
@@ -27,7 +27,13 @@
   .contact { font-size:19px; }
   footer { text-align:center; color:var(--muted); font-size:14px; padding:0 16px 40px; }
 
-  .app { display:flex; gap:18px; align-items:center; }
+  .stores { display:flex; gap:22px; flex-wrap:wrap; margin:14px 0 14px; }
+  .store { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+  .store .badge { display:block; height:44px; }
+  .store .badge img { height:44px; width:auto; display:block; }
+  .store .qr { width:96px; height:96px; border-radius:10px; border:1px solid var(--line); background:#fff; display:block; }
+  @media (max-width:560px) { .store .qr { display:none; } }
+  .app { display:flex; gap:18px; align-items:flex-start; }
   .app img { width:84px; height:84px; border-radius:19px; box-shadow:0 4px 14px rgba(0,0,0,.25); flex:none; }
   .app h3 { margin:0 0 4px; font-size:20px; }
   .app p { margin:2px 0; }
@@ -37,7 +43,7 @@
 <body>
 <header>
   <h1>Ajmi Apps</h1>
-  <p>iPhone apps by Issameddine Ajmi</p>
+  <p>Apps by Issameddine Ajmi</p>
 </header>
 <main>
   <section>
@@ -47,7 +53,11 @@
       <div>
         <h3>Noor - World Islam Radio</h3>
         <p>Islamic radio from every land. Live Quran, lectures and more from around the world, with sleep timer, recording and a built-in Quran.</p>
-        <p class="links"><a href="https://apps.apple.com/app/noor-world-islam-radio/id6826891367">App Store</a><a href="noorradio/">Support</a><a href="noorradio/privacy.html">Privacy</a></p>
+        <div class="stores">
+      <div class="store"><a class="badge" href="https://apps.apple.com/app/noor-world-islam-radio/id6826891367"><img src="assets/appstore-badge.svg" alt="Download on the App Store"></a><img class="qr" src="assets/qr-noor-ios.png" alt="QR code for App Store"></div>
+      <div class="store"><a class="badge" href="https://play.google.com/store/apps/details?id=com.issameddineajmi.noorradio"><img src="assets/googleplay-badge.png" alt="Get it on Google Play"></a><img class="qr" src="assets/qr-noor-android.png" alt="QR code for Google Play"></div>
+    </div>
+        <p class="links"><a href="noorradio/">Support</a><a href="noorradio/privacy.html">Privacy</a></p>
       </div>
     </div>
     <div class="app" style="margin-top:22px">
@@ -55,7 +65,10 @@
       <div>
         <h3>CardioNews</h3>
         <p>Cardiology news and congresses from around the world, translated into English, with alerts for your topics.</p>
-        <p class="links"><a href="https://apps.apple.com/app/cardionews/id6831628344">App Store</a><a href="cardionews/">Support</a><a href="cardionews/privacy.html">Privacy</a></p>
+        <div class="stores">
+      <div class="store"><a class="badge" href="https://apps.apple.com/app/cardionews/id6831628344"><img src="assets/appstore-badge.svg" alt="Download on the App Store"></a><img class="qr" src="assets/qr-cardionews-ios.png" alt="QR code for App Store"></div>
+    </div>
+        <p class="links"><a href="cardionews/">Support</a><a href="cardionews/privacy.html">Privacy</a></p>
       </div>
     </div>
     <div class="app" style="margin-top:22px">

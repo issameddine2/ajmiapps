@@ -25,6 +25,12 @@
   a { color:var(--blue); }
   @media (prefers-color-scheme: dark) { a { color:#8db8ff; } }
   .contact { font-size:19px; }
+  .stores { display:flex; gap:22px; flex-wrap:wrap; margin:14px 0 14px; }
+  .store { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+  .store .badge { display:block; height:44px; }
+  .store .badge img { height:44px; width:auto; display:block; }
+  .store .qr { width:96px; height:96px; border-radius:10px; border:1px solid var(--line); background:#fff; display:block; }
+  @media (max-width:560px) { .store .qr { display:none; } }
   footer { text-align:center; color:var(--muted); font-size:14px; padding:0 16px 40px; }
 
   .todo { background:#fff4cc; color:#5a4300; padding:2px 6px; border-radius:6px; font-size:.92em; }
@@ -44,7 +50,9 @@
     <h2>About the app</h2>
     <p>CardioNews brings new cardiology papers and news from around the world into one English feed. Titles and summaries in other languages, for example Chinese, Japanese or Korean, are translated automatically on your iPhone, and every item links to the original source. You can save articles, get alerts for topics or keywords you choose, and browse major cardiology congresses worldwide by topic (such as interventional, electrophysiology and heart failure) and region. For physicians in Germany there is also a Fortbildungen section with congresses, courses and webinars, starting with the German Cardiac Society (DGK).</p>
     <p>Requires iOS 18 or later.</p>
-    <p><a href="https://apps.apple.com/app/cardionews/id6831628344">Download on the App Store</a></p>
+    <div class="stores">
+      <div class="store"><a class="badge" href="https://apps.apple.com/app/cardionews/id6831628344"><img src="../assets/appstore-badge.svg" alt="Download on the App Store"></a><img class="qr" src="../assets/qr-cardionews-ios.png" alt="QR code for App Store"></div>
+    </div>
   </section>
 
   <section>

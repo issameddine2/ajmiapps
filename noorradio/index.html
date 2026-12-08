@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Noor Radio – Support | Ajmi Apps</title>
-<meta name="description" content="Support for Noor Radio, an iPhone app for Islamic radio stations from around the world.">
+<meta name="description" content="Support for Noor Radio, an iPhone and Android app for Islamic radio stations from around the world.">
 <link rel="icon" href="icon.png">
 <style>
   :root { --blue:#1b55a8; --navy:#0b2a5c; --gold:#d9a63c; --ink:#1c2430; --muted:#5b6675; --bg:#f4f6fa; --card:#ffffff; --line:#e1e6ee; }
@@ -25,6 +25,12 @@
   a { color:var(--blue); }
   @media (prefers-color-scheme: dark) { a { color:#8db8ff; } }
   .contact { font-size:19px; }
+  .stores { display:flex; gap:22px; flex-wrap:wrap; margin:14px 0 14px; }
+  .store { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+  .store .badge { display:block; height:44px; }
+  .store .badge img { height:44px; width:auto; display:block; }
+  .store .qr { width:96px; height:96px; border-radius:10px; border:1px solid var(--line); background:#fff; display:block; }
+  @media (max-width:560px) { .store .qr { display:none; } }
   footer { text-align:center; color:var(--muted); font-size:14px; padding:0 16px 40px; }
 </style>
 </head>
@@ -37,8 +43,12 @@
 <main>
   <section>
     <h2>About the app</h2>
-    <p>Noor Radio is an iPhone app for listening to Islamic radio stations from around the world. Choose a country, tap a station and listen live. The app keeps playing in the background, supports AirPlay and has a sleep timer. You can record a station and share the recording, identify which surah is being recited, and read the Quran inside the app.</p>
-    <p><a href="https://apps.apple.com/app/noor-world-islam-radio/id6826891367">Download on the App Store</a></p>
+    <p>Noor Radio is an app for iPhone and Android for listening to Islamic radio stations from around the world. Choose a country, tap a station and listen live. The app keeps playing in the background and has a sleep timer. You can record a station, identify which surah is being recited, and read the Quran inside the app.</p>
+    <p>On iPhone it supports AirPlay and CarPlay. On Android it works with Android Auto, so you can listen in the car.</p>
+    <div class="stores">
+      <div class="store"><a class="badge" href="https://apps.apple.com/app/noor-world-islam-radio/id6826891367"><img src="../assets/appstore-badge.svg" alt="Download on the App Store"></a><img class="qr" src="../assets/qr-noor-ios.png" alt="QR code for App Store"></div>
+      <div class="store"><a class="badge" href="https://play.google.com/store/apps/details?id=com.issameddineajmi.noorradio"><img src="../assets/googleplay-badge.png" alt="Get it on Google Play"></a><img class="qr" src="../assets/qr-noor-android.png" alt="QR code for Google Play"></div>
+    </div>
   </section>
 
   <section>
@@ -66,7 +76,10 @@
     <p>Tap the ••• button next to a station and pick a time under "Play with sleep timer", or open the player and tap the moon button. The sound fades out and stops when the time is up.</p>
 
     <h3>How do I play on a speaker or Apple TV?</h3>
-    <p>Open the player and tap the AirPlay button, then choose your device.</p>
+    <p>On iPhone, open the player and tap the AirPlay button, then choose your device.</p>
+
+    <h3>Can I use it in the car?</h3>
+    <p>Yes. On iPhone, connect to CarPlay and open Noor Radio. On Android, connect to Android Auto and choose Noor from the media apps.</p>
 
     <h3>Where do the stations come from?</h3>
     <p>From the community-maintained <a href="https://www.radio-browser.info/">Radio Browser</a> directory and a hand-picked list. The stations are provided by third parties; the app does not host any audio.</p>
@@ -74,7 +87,7 @@
 
   <section>
     <h2>Privacy</h2>
-    <p>Noor Radio does not collect any personal data. Read the <a href="privacy.html">privacy policy</a>.</p>
+    <p>Noor Radio does not collect any personal data. Read the privacy policy for <a href="privacy.html">iPhone</a> or <a href="privacy-android.html">Android</a>.</p>
     <p>The Arabic Quran text comes from <a href="https://quranenc.com">QuranEnc.com</a> (The Noble Qur'an Encyclopedia), via the open quran-json project.</p>
   </section>
 </main>
